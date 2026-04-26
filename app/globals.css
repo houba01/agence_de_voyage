@@ -1,0 +1,314 @@
+/* ============================================
+   PREMIUM DARK MODE - ORI VOYAGE
+   ============================================
+   Ambiance: Luxe discret, voyage haut de gamme
+   Palette: Anthracite, Charcoal, Deep Navy, Warm Beige
+   Effets: Glass morphism, dégradés subtils, profondeur élégante
+   ============================================ */
+
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* New Modern Travel Agency Palette */
+  /* Primary: Deep Ocean Blue - Trust, Travel, Professional */
+  /* Accent: Warm Coral/Sunset Orange - Energy, CTAs, Promotions */
+  /* Background: Soft Off-White - Elegant, Readable */
+  
+  --background: oklch(0.98 0.005 250);
+  --foreground: oklch(0.20 0.02 250);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.20 0.02 250);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.20 0.02 250);
+  --primary: oklch(0.45 0.12 250);
+  --primary-foreground: oklch(0.99 0 0);
+  --secondary: oklch(0.95 0.01 250);
+  --secondary-foreground: oklch(0.30 0.02 250);
+  --muted: oklch(0.94 0.008 250);
+  --muted-foreground: oklch(0.50 0.02 250);
+  --accent: oklch(0.65 0.18 35);
+  --accent-foreground: oklch(0.99 0 0);
+  --destructive: oklch(0.55 0.22 25);
+  --destructive-foreground: oklch(0.98 0 0);
+  --border: oklch(0.90 0.01 250);
+  --input: oklch(0.93 0.008 250);
+  --ring: oklch(0.45 0.12 250);
+  --chart-1: oklch(0.45 0.12 250);
+  --chart-2: oklch(0.65 0.18 35);
+  --chart-3: oklch(0.55 0.10 180);
+  --chart-4: oklch(0.60 0.12 300);
+  --chart-5: oklch(0.50 0.15 25);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.98 0.005 250);
+  --sidebar-foreground: oklch(0.20 0.02 250);
+  --sidebar-primary: oklch(0.45 0.12 250);
+  --sidebar-primary-foreground: oklch(0.99 0 0);
+  --sidebar-accent: oklch(0.95 0.01 250);
+  --sidebar-accent-foreground: oklch(0.30 0.02 250);
+  --sidebar-border: oklch(0.90 0.01 250);
+  --sidebar-ring: oklch(0.45 0.12 250);
+}
+
+.dark {
+  /* Premium Dark Palette - Anthracite & Charcoal tones */
+  --background: oklch(0.12 0.008 240);      /* Deep charcoal background */
+  --foreground: oklch(0.95 0.005 240);      /* Soft white foreground */
+  --card: oklch(0.18 0.012 240);            /* Lighter anthracite for cards */
+  --card-foreground: oklch(0.92 0.008 240); /* Slightly softer white for cards */
+  --popover: oklch(0.16 0.01 240);          /* Medium anthracite for popovers */
+  --popover-foreground: oklch(0.94 0.006 240);
+
+  /* Primary - Deep Navy Blue */
+  --primary: oklch(0.55 0.15 240);          /* Premium navy blue */
+  --primary-foreground: oklch(0.98 0.002 240); /* Crisp white */
+
+  /* Secondary - Warm Anthracite */
+  --secondary: oklch(0.22 0.015 240);       /* Warm anthracite */
+  --secondary-foreground: oklch(0.88 0.01 240); /* Soft white */
+
+  /* Muted - Slate Gray */
+  --muted: oklch(0.20 0.012 240);           /* Slate gray */
+  --muted-foreground: oklch(0.65 0.02 240); /* Elegant gray text */
+
+  /* Accent - Warm Sand/Beige */
+  --accent: oklch(0.75 0.08 45);            /* Warm sand beige */
+  --accent-foreground: oklch(0.15 0.02 240); /* Dark navy text */
+
+  /* Destructive - Muted Red */
+  --destructive: oklch(0.55 0.18 15);
+  --destructive-foreground: oklch(0.95 0.005 240);
+
+  /* Borders & Inputs - Subtle */
+  --border: oklch(0.25 0.02 240);           /* Soft border */
+  --input: oklch(0.19 0.014 240);           /* Input background */
+  --ring: oklch(0.55 0.15 240);             /* Navy focus ring */
+
+  /* Charts - Premium colors */
+  --chart-1: oklch(0.55 0.15 240);          /* Navy */
+  --chart-2: oklch(0.75 0.08 45);           /* Sand */
+  --chart-3: oklch(0.65 0.12 30);           /* Warm gold */
+  --chart-4: oklch(0.45 0.18 220);          /* Deep teal */
+  --chart-5: oklch(0.70 0.10 15);           /* Rose gold */
+
+  /* Sidebar - Glass effect ready */
+  --sidebar: oklch(0.14 0.01 240);          /* Darker anthracite */
+  --sidebar-foreground: oklch(0.93 0.007 240);
+  --sidebar-primary: oklch(0.55 0.15 240);
+  --sidebar-primary-foreground: oklch(0.98 0.002 240);
+  --sidebar-accent: oklch(0.20 0.015 240);
+  --sidebar-accent-foreground: oklch(0.88 0.01 240);
+  --sidebar-border: oklch(0.22 0.02 240);
+  --sidebar-ring: oklch(0.55 0.15 240);
+}
+
+@theme inline {
+  --font-sans: 'Geist', 'Geist Fallback';
+  --font-mono: 'Geist Mono', 'Geist Mono Fallback';
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Premium Dark Mode Enhancements */
+@layer components {
+  /* Premium glass effect navbar */
+  .dark header {
+    background: oklch(0.16 0.012 240 / 0.85);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border-bottom: 1px solid oklch(0.25 0.02 240 / 0.3);
+    box-shadow: 0 8px 32px 0 oklch(0 0 0 / 0.12);
+  }
+
+  /* Enhanced card shadows and borders */
+  .dark .shadow-sm {
+    box-shadow: 0 1px 2px 0 oklch(0 0 0 / 0.05);
+  }
+
+  .dark .shadow-lg {
+    box-shadow: 0 10px 15px -3px oklch(0 0 0 / 0.1), 0 4px 6px -4px oklch(0 0 0 / 0.1);
+  }
+
+  .dark .shadow-xl {
+    box-shadow: 0 20px 25px -5px oklch(0 0 0 / 0.1), 0 8px 10px -6px oklch(0 0 0 / 0.1);
+  }
+
+  /* Premium input styling */
+  .dark input[type="text"],
+  .dark input[type="email"],
+  .dark input[type="password"],
+  .dark input[type="tel"],
+  .dark textarea,
+  .dark select {
+    background: oklch(0.19 0.014 240 / 0.6);
+    border: 1px solid oklch(0.25 0.02 240 / 0.4);
+    color: oklch(0.95 0.005 240);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark input[type="text"]:focus,
+  .dark input[type="email"]:focus,
+  .dark input[type="password"]:focus,
+  .dark input[type="tel"]:focus,
+  .dark textarea:focus,
+  .dark select:focus {
+    background: oklch(0.22 0.015 240 / 0.8);
+    border-color: oklch(0.55 0.15 240 / 0.6);
+    box-shadow: 0 0 0 3px oklch(0.55 0.15 240 / 0.1);
+  }
+
+  /* Navbar search inputs special styling */
+  .dark header input[type="text"] {
+    background: oklch(0.20 0.015 240 / 0.7);
+    border: 1px solid oklch(0.28 0.025 240 / 0.5);
+    backdrop-filter: blur(10px);
+  }
+
+  .dark header input[type="text"]:focus {
+    background: oklch(0.24 0.018 240 / 0.9);
+    border-color: oklch(0.65 0.12 30 / 0.6);
+    box-shadow: 0 0 0 3px oklch(0.65 0.12 30 / 0.15);
+  }
+
+  /* Hero section premium background */
+  .dark .bg-gradient-to-br {
+    background: linear-gradient(135deg,
+      oklch(0.14 0.01 240) 0%,
+      oklch(0.16 0.012 240) 30%,
+      oklch(0.17 0.014 240) 70%,
+      oklch(0.15 0.011 240) 100%);
+    position: relative;
+  }
+
+  .dark .bg-gradient-to-br::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(ellipse at top, oklch(0.75 0.08 45 / 0.03) 0%, transparent 50%);
+    pointer-events: none;
+  }
+
+  /* Subtle section separators */
+  .dark .border-border {
+    @apply border-border/30;
+  }
+
+  /* Footer premium styling */
+  .dark footer {
+    @apply bg-card/95 border-border/20;
+    background: linear-gradient(180deg,
+      oklch(0.16 0.012 240) 0%,
+      oklch(0.14 0.01 240) 100%);
+  }
+
+  /* Premium accent touches */
+  .dark .text-accent {
+    color: oklch(0.75 0.08 45);
+  }
+
+  .dark .bg-accent {
+    background-color: oklch(0.75 0.08 45);
+  }
+
+  .dark .border-accent {
+    border-color: oklch(0.75 0.08 45);
+  }
+
+  /* Enhanced button hover effects */
+  .dark button:hover {
+    transform: translateY(-1px);
+    transition: all 0.2s ease-in-out;
+  }
+
+  /* Premium card styling */
+  .dark [class*="Card"] {
+    background: linear-gradient(145deg,
+      oklch(0.18 0.012 240) 0%,
+      oklch(0.20 0.015 240) 100%);
+    border: 1px solid oklch(0.25 0.02 240 / 0.3);
+    box-shadow: 0 4px 6px -1px oklch(0 0 0 / 0.08), 0 2px 4px -2px oklch(0 0 0 / 0.08);
+  }
+
+  /* Premium card hover effects */
+  .dark [class*="Card"]:hover {
+    transform: translateY(-3px);
+    background: linear-gradient(145deg,
+      oklch(0.20 0.015 240) 0%,
+      oklch(0.22 0.018 240) 100%);
+    border-color: oklch(0.35 0.025 240 / 0.4);
+    box-shadow: 0 20px 25px -5px oklch(0 0 0 / 0.12), 0 8px 10px -6px oklch(0 0 0 / 0.12);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  /* Premium dialog modals */
+  .dark [data-slot="dialog-content"] {
+    background: linear-gradient(145deg,
+      oklch(0.18 0.012 240) 0%,
+      oklch(0.20 0.015 240) 100%);
+    border: 1px solid oklch(0.25 0.02 240 / 0.3);
+    box-shadow: 0 25px 50px -12px oklch(0 0 0 / 0.25);
+    backdrop-filter: blur(16px);
+  }
+
+  .dark [data-slot="dialog-overlay"] {
+    background: oklch(0 0 0 / 0.6);
+    backdrop-filter: blur(8px);
+  }
+
+  /* Star ratings premium color */
+  .dark .fill-accent {
+    fill: oklch(0.75 0.08 45);
+  }
+
+  .dark .text-accent {
+    color: oklch(0.75 0.08 45);
+  }
+}
